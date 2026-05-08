@@ -39,7 +39,7 @@
     "clean": "rm -rf dist && npm run test:clean",
     "sbom": "npx --yes @cyclonedx/cyclonedx-npm --output-format json --output-file dist/sbom.cdx.json --omit dev",
     "prepublishOnly": "npm run build",
-    "prepare": "husky"
+    "prepare": "npm run build"
   },
   "repository": {
     "type": "git",
